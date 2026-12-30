@@ -58,6 +58,20 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "fastapi-rest-apis",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Build and test REST API endpoints with FastAPI, Pydantic validation, and CRUD operations.",
+      "path": "assignments/fastapi-rest-apis",
+      "dueDate": "2027-01-06",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "main.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
