@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "fastapi-sqlite",
+      "title": "Persisting FastAPI Data with SQLite",
+      "description": "Extend a FastAPI books API to store data in SQLite and preserve changes between server restarts.",
+      "path": "assignments/fastapi-sqlite",
+      "dueDate": "2027-01-06",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "main.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
